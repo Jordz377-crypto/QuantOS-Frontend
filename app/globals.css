@@ -1,0 +1,145 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-dark-bg: #0F1117;
+    --color-surface: #1A1D28;
+    --color-surface-hover: #222639;
+    --color-border: #2A2D3A;
+    --color-border-light: #363949;
+    --color-primary: #4F8CFF;
+    --color-primary-hover: #3A7BFF;
+    --color-primary-muted: rgba(79, 140, 255, 0.15);
+    --color-success: #34D399;
+    --color-success-muted: rgba(52, 211, 153, 0.15);
+    --color-warning: #FBBF24;
+    --color-warning-muted: rgba(251, 191, 36, 0.15);
+    --color-danger: #EF4444;
+    --color-danger-muted: rgba(239, 68, 68, 0.15);
+    --color-text-primary: #E8EAF0;
+    --color-text-secondary: #8B8FA3;
+    --color-text-muted: #5C5F73;
+
+    --background: 0 0% 6%;
+    --foreground: 0 0% 91%;
+    --card: 0 0% 10%;
+    --card-foreground: 0 0% 91%;
+    --popover: 0 0% 10%;
+    --popover-foreground: 0 0% 91%;
+    --primary: 213 100% 65%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 0 0% 15%;
+    --secondary-foreground: 0 0% 91%;
+    --muted: 0 0% 15%;
+    --muted-foreground: 0 0% 55%;
+    --accent: 0 0% 15%;
+    --accent-foreground: 0 0% 91%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 17%;
+    --input: 0 0% 17%;
+    --ring: 213 100% 65%;
+    --radius: 0.375rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-dark-bg text-text-primary;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  }
+
+  .font-mono {
+    font-family: 'SF Mono', 'Fira Code', 'Consolas', monospace;
+  }
+}
+
+@tailwind utilities;
+
+@utility dark-bg {
+  background-color: var(--color-dark-bg);
+}
+
+@utility surface {
+  background-color: var(--color-surface);
+}
+
+@utility surface-hover {
+  background-color: var(--color-surface-hover);
+}
+
+@utility border-dark {
+  border-color: var(--color-border);
+}
+
+@utility border-light {
+  border-color: var(--color-border-light);
+}
+
+@utility text-primary {
+  color: var(--color-text-primary);
+}
+
+@utility text-secondary {
+  color: var(--color-text-secondary);
+}
+
+@utility text-muted {
+  color: var(--color-text-muted);
+}
+
+@utility primary {
+  color: var(--color-primary);
+}
+
+@utility bg-primary {
+  background-color: var(--color-primary);
+}
+
+@utility bg-primary-hover {
+  background-color: var(--color-primary-hover);
+}
+
+@utility bg-primary-muted {
+  background-color: var(--color-primary-muted);
+}
+
+@utility success {
+  color: var(--color-success);
+}
+
+@utility bg-success {
+  background-color: var(--color-success);
+}
+
+@utility bg-success-muted {
+  background-color: var(--color-success-muted);
+}
+
+@utility warning {
+  color: var(--color-warning);
+}
+
+@utility bg-warning {
+  background-color: var(--color-warning);
+}
+
+@utility bg-warning-muted {
+  background-color: var(--color-warning-muted);
+}
+
+@utility danger {
+  color: var(--color-danger);
+}
+
+@utility bg-danger {
+  background-color: var(--color-danger);
+}
+
+@utility bg-danger-muted {
+  background-color: var(--color-danger-muted);
+}
